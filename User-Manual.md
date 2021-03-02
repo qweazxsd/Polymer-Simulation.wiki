@@ -11,7 +11,8 @@ To run the program and play around with it yourself:
 6. PyCharm is highly recommended to view the code, run it, and for library management.
 ### Important prerequisites: make sure all the libraries that the script imports are installed correctly and are up to date. 
 
+
 # visualizing the polymers 
 
-I added the script 'simulation.py' which draws a random polymer with Nm monomers (as inputted in 'input.txt').
+I added the script 'simulation.py' which draws ONE random polymer with Nm monomers (as inputted in 'input.txt').
 ### Important Note: the scrip only draws polymers in 3D, even if the input is 2D.
