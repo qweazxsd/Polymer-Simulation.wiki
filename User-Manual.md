@@ -14,5 +14,5 @@ To run the program and play around with it yourself:
 
 # visualizing the polymers 
 
-I added the script 'simulation.py' which draws ONE random polymer with Nm monomers (as inputted in 'input.txt').
+I added the script 'simulation.py' which draws ONE random polymer for every polymer length given in the 'input.txt' file.
 ### Important Note: the scrip only draws polymers in 3D, even if the input is 2D.
