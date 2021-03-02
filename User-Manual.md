@@ -1,3 +1,5 @@
+# Instructions
+
 To run the program and play around with it yourself:
 
 1. Download the files as zip.
@@ -7,3 +9,9 @@ To run the program and play around with it yourself:
 * Polymer Lengths must be of the same format as python lists.
 * There must be 1 space between the '=' sign and the value.
 5. It is recommended to put the files in a designated folder for the script may create many .txt files as it saves data.
+### Important prerequisites: make sure all the libraries that the script imports are installed correctly and are up to date.
+
+# visualizing the polymers 
+
+I added the script 'simulation.py' which draws a random polymer with Nm monomers (as inputted in 'input.txt').
+### Important Note: the scrip only draws polymers in 3D, even if the input is 2D.
